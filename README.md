@@ -8,4 +8,4 @@ A standalone Python 3 program that generates an original, beginner-friendly 100g
 
 Bounty page: https://make.fun/c/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce
 
-Bounty: https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce
+[Bounty page](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
